@@ -1,0 +1,13 @@
+{
+  "total": 915,
+  "overdue": 173,
+  "due_soon": 32,
+  "p0": 116,
+  "p1": 340,
+  "p2": 155,
+  "unassigned": 103,
+  "new_count": 915,
+  "closed_count": 0,
+  "excluded_closed": 3181,
+  "excluded_done": 23
+}
