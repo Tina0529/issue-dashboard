@@ -378,7 +378,7 @@
             </a>
         </nav>
         <div class="sidebar-footer">
-            <div class="sidebar-timestamp">更新: 2026-12-16 01:18</div>
+            <div class="sidebar-timestamp">更新: 2026-12-16 19:00</div>
             <button class="sidebar-refresh-btn" id="refreshBtn" onclick="triggerRefresh()" title="手动更新数据">
                 <span class="refresh-icon">🔄</span>
                 <span class="refresh-text">更新数据</span>
@@ -403,8 +403,8 @@
                 <div class="stat-card-label">🔴 P0 紧急</div>
                 <div class="stat-card-change">- 无变化</div>
             </div>
-            <div class="stat-card info" title="仅统计 OPEN 且未标记 Done 的 Issue；另有 3181 条已关闭、23 条已标记 Done 未计入">
-                <div class="stat-card-value">915</div>
+            <div class="stat-card info" title="仅统计 OPEN 且未标记 Done 的 Issue；另有 3204 条已关闭、22 条已标记 Done 未计入">
+                <div class="stat-card-value">989</div>
                 <div class="stat-card-label">📋 活跃总计</div>
                 <div class="stat-card-change">- 无变化</div>
             </div>
@@ -426,15 +426,15 @@
                     <div class="health-label">健康评分 (满分100)</div>
                     <div class="health-details">
                         <div class="health-detail">
-                            <div class="health-detail-value" style="color: var(--danger)">19%</div>
+                            <div class="health-detail-value" style="color: var(--danger)">17%</div>
                             <div class="health-detail-label">逾期率</div>
                         </div>
                         <div class="health-detail">
-                            <div class="health-detail-value" style="color: var(--warning)">13%</div>
+                            <div class="health-detail-value" style="color: var(--warning)">12%</div>
                             <div class="health-detail-label">P0占比</div>
                         </div>
                         <div class="health-detail">
-                            <div class="health-detail-value" style="color: var(--text-muted)">11%</div>
+                            <div class="health-detail-value" style="color: var(--text-muted)">10%</div>
                             <div class="health-detail-label">未分配率</div>
                         </div>
                     </div>
@@ -628,7 +628,7 @@
             data: {
                 labels: ['P0', 'P1', 'P2', '未设置'],
                 datasets: [{
-                    data: [116, 340, 155, 304],
+                    data: [116, 339, 155, 379],
                     backgroundColor: ['#EF4444', '#EAB308', '#3B82F6', '#475569'],
                     borderWidth: 0
                 }]
@@ -649,7 +649,7 @@
             data: {
                 labels: ['已逾期', '本周内', '本月内', '更晚', '无截止日'],
                 datasets: [{
-                    data: [173, 32, 81, 13, 616],
+                    data: [173, 32, 81, 13, 690],
                     backgroundColor: ['#EF4444', '#F97316', '#EAB308', '#22C55E', '#475569'],
                     borderWidth: 0
                 }]
@@ -668,11 +668,11 @@
         new Chart(document.getElementById('trendChart'), {
             type: 'line',
             data: {
-                labels: ["2026-11-29", "2026-11-30", "2026-12-01", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14"],
+                labels: ["2026-11-30", "2026-12-01", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16"],
                 datasets: [
                     {
                         label: '总数',
-                        data: [877, 892, 901, 903, 902, 907, 909, 902, 908, 870, 912, 905, 907, 917],
+                        data: [892, 901, 903, 902, 907, 909, 902, 908, 870, 912, 905, 907, 917, 915],
                         borderColor: '#3B82F6',
                         backgroundColor: 'rgba(59, 130, 246, 0.1)',
                         fill: true,
@@ -680,7 +680,7 @@
                     },
                     {
                         label: '逾期',
-                        data: [149, 148, 152, 155, 158, 158, 158, 157, 159, 164, 168, 170, 170, 170],
+                        data: [148, 152, 155, 158, 158, 158, 157, 159, 164, 168, 170, 170, 170, 173],
                         borderColor: '#EF4444',
                         backgroundColor: 'rgba(239, 68, 68, 0.1)',
                         fill: true,
@@ -688,7 +688,7 @@
                     },
                     {
                         label: 'P0',
-                        data: [140, 139, 139, 138, 137, 139, 140, 137, 138, 127, 123, 122, 123, 120],
+                        data: [139, 139, 138, 137, 139, 140, 137, 138, 127, 123, 122, 123, 120, 116],
                         borderColor: '#EAB308',
                         backgroundColor: 'rgba(234, 179, 8, 0.1)',
                         fill: true,
@@ -722,7 +722,7 @@
                     },
                     {
                         label: 'P1',
-                        data: [249, 235, 40, 40, 6, 16, 26, 19, 13, 15, 18, 0, 14, 4, 7],
+                        data: [247, 236, 40, 39, 6, 16, 26, 19, 13, 15, 18, 0, 14, 4, 7],
                         backgroundColor: '#EAB308'
                     },
                     {
@@ -760,21 +760,21 @@
         new Chart(document.getElementById('assigneeChart'), {
             type: 'bar',
             data: {
-                labels: ["qq98982", "ianhuangsp", "annSharon", "qianlir", "fufengkai", "shuiRong", "csh28", "vincentdotli", "Denya0529", "zhuchaowe", "lirhcoder", "beehoo"],
+                labels: ["ianhuangsp", "qq98982", "annSharon", "qianlir", "fufengkai", "shuiRong", "csh28", "vincentdotli", "Denya0529", "zhuchaowe", "lirhcoder", "beehoo"],
                 datasets: [
                     {
                         label: '逾期',
-                        data: [91, 32, 8, 1, 5, 0, 2, 2, 29, 2, 8, 4],
+                        data: [32, 91, 8, 1, 5, 0, 2, 2, 29, 2, 8, 4],
                         backgroundColor: '#EF4444'
                     },
                     {
                         label: 'P0',
-                        data: [25, 20, 4, 12, 9, 6, 3, 2, 18, 5, 5, 4],
+                        data: [20, 25, 4, 12, 9, 6, 3, 2, 18, 5, 5, 4],
                         backgroundColor: '#EAB308'
                     },
                     {
                         label: '其他',
-                        data: [85, 121, 103, 95, 47, 49, 46, 37, -18, 17, 8, -3],
+                        data: [196, 86, 103, 95, 47, 48, 46, 36, -18, 17, 8, -3],
                         backgroundColor: '#3B82F6'
                     }
                 ]
@@ -796,10 +796,10 @@
         new Chart(document.getElementById('closedChart'), {
             type: 'line',
             data: {
-                labels: ["2026-11-29", "2026-11-30", "2026-12-01", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14"],
+                labels: ["2026-11-30", "2026-12-01", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16"],
                 datasets: [{
                     label: '完成数',
-                    data: [0, 1, 4, 0, 4, 0, 0, 9, 2, 0, 21, 10, 0, 4],
+                    data: [1, 4, 0, 4, 0, 0, 9, 2, 0, 21, 10, 0, 4, 0],
                     borderColor: '#22C55E',
                     backgroundColor: 'rgba(34, 197, 94, 0.2)',
                     fill: true,
@@ -825,10 +825,10 @@
         new Chart(document.getElementById('newChart'), {
             type: 'line',
             data: {
-                labels: ["2026-11-29", "2026-11-30", "2026-12-01", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14"],
+                labels: ["2026-11-30", "2026-12-01", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-16"],
                 datasets: [{
                     label: '新增数',
-                    data: [2, 13, 11, 903, 2, 5, 2, 3, 8, 870, 60, 3, 2, 14],
+                    data: [13, 11, 903, 2, 5, 2, 3, 8, 870, 60, 3, 2, 14, 915],
                     borderColor: '#3B82F6',
                     backgroundColor: 'rgba(59, 130, 246, 0.2)',
                     fill: true,
